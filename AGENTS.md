@@ -5,6 +5,9 @@ Desenvolver do zero um framework MVC próprio em PHP puro. O projeto usa Compose
 
 O agente de desenvolvimento é o Antigravity. Este documento, as Rules em `.agents/rules/` e as Skills em `.agents/skills/` são a referência operacional do projeto.
 
+## Proibição de leitura
+1. Nunca leia o arquivo curso.md
+
 ## Princípios obrigatórios
 1. Respeite o princípio da responsabilidade única (SRP), baixo acoplamento e alta coesão.
 2. Não use outro framework PHP como base. As funcionalidades centrais — roteamento, Request, Response, sessões, ORM/Model, Query Builder e paginação — devem ser implementadas no projeto.

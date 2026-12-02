@@ -1,10 +1,17 @@
 {
     "name": "xande/framework-php",
+    "require": {
+        "php": "^8.2",
+        "vlucas/phpdotenv": "^5.6",
+        "php-di/php-di": "^7.0",
+        "league/plates": "^3.6"
+    },
     "require-dev": {
         "symfony/var-dumper": "^8.2"
     },
     "autoload": {
         "psr-4": {
+            "Core\\": "src/",
             "app\\": "app/"
         }
     },
@@ -13,6 +20,5 @@
             "name": "Alexandre Eduardo Cardoso",
             "email": "alecar2007@gmail.com"
         }
-    ],
-    "require": {}
+    ]
 }
